@@ -5,6 +5,16 @@
         "uniques": ["[This Unit] upgrades for free including special upgrades"]
     },
     {
+        "name": "a captured supply cache",
+        "notification": "We captured a supply cache in the ruins, upgrading and repairing our unit!",
+        "uniques": ["[This Unit] upgrades for free including special upgrades", "[This Unit] heals [100] HP"]
+    },
+    {
+        "name": "veteran mercenaries share their knowledge",
+        "notification": "Veteran mercenaries share their knowledge and equipment with us!",
+        "uniques": ["[This Unit] upgrades for free including special upgrades", "[This Unit] gains [10] XP"]
+    },
+    {
         "name": "discover cultural artifacts",
         "notification": "We have discovered cultural artifacts in the ruins! (+20 culture)",
         "uniques": ["Unavailable"]
