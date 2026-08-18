@@ -5,6 +5,10 @@
 		"uniques": ["Double movement in [Coast]", "Double movement in [Ocean]", "Double movement in [Lakes]"]
 	},
 {
+		"name": "Airlift Capability",
+		"uniques": ["May Paradrop to [{Friendly Land} {City center}] tiles up to [999] tiles away"]
+	},
+{
 		"name": "Ignore Zone of Control",
 		"uniques": ["Ignores Zone of Control"]
 	},

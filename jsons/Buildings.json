@@ -1005,6 +1005,15 @@
 		"uniques": ["Destroyed when the city is captured"]
 	},
 	{
+		"name": "Airforce Academy",
+		"culture": 1,
+		"isNationalWonder": true,
+		"requiredBuilding": "Heroic Epic",
+		"requiredTech": "Flight",
+		"uniques": ["Only available <if [Military Base] is constructed>",
+			"All newly-trained [All] units [in this city] receive the [Airlift Capability] promotion"]
+	},
+	{
 		"name": "Statue of Liberty",
 		"culture": 1,
 		"isWonder": true,
