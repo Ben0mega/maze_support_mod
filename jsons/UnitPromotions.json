@@ -196,7 +196,7 @@
 	{
 		"name": "Blitz",
 		"prerequisites": ["Shock III","Drill III"],
-		"uniques": ["[1] additional attacks per turn"],
+		"uniques": ["[1] additional attacks per turn", "Ignores Zone of Control"],
 		"unitTypes": ["Sword","Gunpowder","Mounted","Armored"],
         "column": 6,
         "row": 4
